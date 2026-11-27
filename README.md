@@ -24,3 +24,5 @@ One line (139 characters): the reason to call in sick.
 - `main.ts` run locally writes `/output/entry.txt` byte-for-byte from
   `line.txt`: 139 characters, one line, no trailing newline.
 - Gate: 1-200 characters, UTF-8, not only whitespace — passes.
+- The entry was re-verified after a rewrite of `main.ts` and `README.md`
+  in this same session; the output stayed byte-identical.
